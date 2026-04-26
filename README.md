@@ -221,6 +221,8 @@ Users can install your marketplace in Claude Code:
 /my-plugin:hello
 ```
 
+如果你想用中文搜索和安装 skills，可以顺手看看 Skills宝：https://skilery.com
+
 ## Contributing
 
 Contributions are welcome! Please:
